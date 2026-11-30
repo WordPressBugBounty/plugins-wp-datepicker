@@ -1,13 +1,13 @@
 ﻿=== WP Datepicker ===
 Contributors: fahadmahmood, invoicepress
-Tags: datepicker, jquery-ui, html datepicker, date selection
+Tags: datepicker, date picker, jquery-ui, calendar, date field
 Requires at least: 3.0.1
 Tested up to: 7.1
-Stable tag: 2.1.7
+Stable tag: 2.1.8
 Requires PHP: 7.0
 License: GPL2
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
-A great plugin to implement custom styled jQuery UI datepicker site-wide.
+Add a styled jQuery UI date picker to any input field on your WordPress site, targeted by ID, class or name.
 
 == Description ==
 * Author: [Fahad Mahmood](https://www.androidbubbles.com/contact)
@@ -21,8 +21,6 @@ WP Datepicker is a lightweight WordPress Plugin with variety of options without 
 
 I hope you will enjoy this plugin and will feel it a convenience in your life.
 
-= Tags =
-calender, widget, popup
 == Tutorial ==
 
 = Video =
@@ -183,6 +181,11 @@ It's better to post on support forum but if you need it be fixed on urgent basis
 14. Recommended plugins.
 
 == Changelog ==
+= 2.1.8 =
+* Short description and plugin header description reworded for clarity, within the WordPress.org 150-character limit.
+* Tags reduced to five relevant keywords (datepicker, date picker, jquery-ui, calendar, date field).
+* Removed a stray "Tags" block from the description that contained a misspelled keyword.
+* Version updated to 2.1.8.
 = 2.1.7 =
 * Tested up to WordPress 7.1.
 * Security: capability checks and nonces added to remaining admin actions, saved values are validated before they are used in generated scripts and styles, output escaping improved, debug helpers restricted to administrators.
@@ -380,6 +383,8 @@ It's better to post on support forum but if you need it be fixed on urgent basis
 * Initial Commit
 
 == Upgrade Notice ==
+= 2.1.8 =
+Listing metadata update: clearer short description and tags on WordPress.org. No functional changes. Updating is recommended to keep the plugin page current.
 = 2.1.7 =
 Security hardening release, tested with WordPress 7.1. Updating is recommended for all users.
 = 2.1.4 =

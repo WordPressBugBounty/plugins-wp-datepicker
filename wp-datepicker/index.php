@@ -2,8 +2,8 @@
 /*
 Plugin Name: WP Datepicker
 Plugin URI: http://androidbubble.com/blog/wordpress/plugins/wp-datepicker
-Description: WP Datepicker is a great plugin to implement custom styled jQuery UI datepicker site-wide. You can set background images and manage CSS from your theme.
-Version: 2.1.7
+Description: Add a styled jQuery UI date picker to any input field on your WordPress site, targeted by ID, class or name.
+Version: 2.1.8
 Author: Fahad Mahmood
 Author URI: https://www.androidbubbles.com
 Text Domain: wp-datepicker
