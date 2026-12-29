@@ -2,8 +2,8 @@
 /*
 Plugin Name: WP Datepicker
 Plugin URI: http://androidbubble.com/blog/wordpress/plugins/wp-datepicker
-Description: Add a styled jQuery UI date picker to any input field on your WordPress site, targeted by ID, class or name.
-Version: 2.1.8
+Description: Adds a styled jQuery UI date picker to any input field, selected by ID, class or name, with multilingual support.
+Version: 2.1.9
 Author: Fahad Mahmood
 Author URI: https://www.androidbubbles.com
 Text Domain: wp-datepicker

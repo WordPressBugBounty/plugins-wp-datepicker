@@ -1,13 +1,13 @@
 ﻿=== WP Datepicker ===
 Contributors: fahadmahmood, invoicepress
-Tags: datepicker, date picker, jquery-ui, calendar, date field
+Tags: datepicker, date picker, jquery-ui, calendar, form field
 Requires at least: 3.0.1
-Tested up to: 7.1
-Stable tag: 2.1.8
+Tested up to: 7.2
+Stable tag: 2.1.9
 Requires PHP: 7.0
 License: GPL2
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
-Add a styled jQuery UI date picker to any input field on your WordPress site, targeted by ID, class or name.
+Adds a styled jQuery UI date picker to any input field, selected by ID, class or name, with multilingual support.
 
 == Description ==
 * Author: [Fahad Mahmood](https://www.androidbubbles.com/contact)
@@ -181,6 +181,11 @@ It's better to post on support forum but if you need it be fixed on urgent basis
 14. Recommended plugins.
 
 == Changelog ==
+= 2.1.9 =
+* Short description and plugin description reworded for clarity, within the 150-character limit.
+* Tags: "date field" replaced with "form field", five relevant tags kept.
+* Tested up to WordPress 7.2.
+* Version updated to 2.1.9.
 = 2.1.8 =
 * Short description and plugin header description reworded for clarity, within the WordPress.org 150-character limit.
 * Tags reduced to five relevant keywords (datepicker, date picker, jquery-ui, calendar, date field).
@@ -383,6 +388,8 @@ It's better to post on support forum but if you need it be fixed on urgent basis
 * Initial Commit
 
 == Upgrade Notice ==
+= 2.1.9 =
+Listing metadata update: clearer short description and tags on WordPress.org, tested with WordPress 7.2. No functional changes. Updating is recommended to keep the plugin page current.
 = 2.1.8 =
 Listing metadata update: clearer short description and tags on WordPress.org. No functional changes. Updating is recommended to keep the plugin page current.
 = 2.1.7 =
